@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -o /dev/null -w \"7352:%{http_code}\\\\n\" http://localhost:7352/)",
+      "Bash(curl -s -o /dev/null -w \"5173:%{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s http://localhost:7352/)",
+      "PowerShell(npm run build)",
+      "WebSearch",
+      "WebFetch(domain:fortune.netoff.co.jp)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
